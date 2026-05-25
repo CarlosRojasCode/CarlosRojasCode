@@ -32,4 +32,12 @@ Soy un perfil híbrido que une la **potencia técnica** con la **visión de nego
 - [Email](car.rojas.sanchez@gmail.com)
 
 ---
+
+### 🚀 Proyectos Destacados
+
+* **[📱 Engañón - Android App (TFG)](https://github.com/CarlosRojasCode/Enganon-Android-App)**
+    *Aplicación nativa en Java de juego de roles con léxico andaluz. Incluye APK instalable en la sección de Releases.*
+
+---
+
 *"El código es la herramienta, la solución es el objetivo."*
