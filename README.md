@@ -1,16 +1,35 @@
-## Hi there 👋
+# ¡Hola! Soy Carlos Rojas 👋
 
-<!--
-**CarlosMPE/CarlosMPE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Desarrollador Full Stack (DAM) & Estratega de Marketing
 
-Here are some ideas to get you started:
+Soy un perfil híbrido que une la **potencia técnica** con la **visión de negocio**. Mi objetivo es crear soluciones digitales que no solo funcionen perfectamente por dentro, sino que aporten resultados reales por fuera.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Mi Stack Técnico
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-875A7B?style=for-the-badge&logo=odoo&logoColor=white)
+
+* **Backend:** Python (Odoo ERP), Java.
+* **Frontend & Data:** XML, SQL, Gestión de Bases de Datos.
+* **DevOps:** Docker, Entornos de despliegue profesional.
+* **Marketing & SEO:** Estrategia digital, UX/UI y optimización para buscadores.
+
+---
+
+### 📈 ¿Qué aporto a un equipo?
+* **Mentalidad Resolutiva:** No solo escribo código, soluciono problemas de negocio.
+* **Perfil Híbrido:** Capacidad para hablar el lenguaje técnico y el comercial.
+* **Aprendizaje Continuo:** Inquieto por las nuevas tecnologías y la eficiencia en los procesos.
+
+---
+
+### 📫 Conectemos:
+- [LinkedIn](https://www.linkedin.com/in/carlosrojasanchez/)
+- [Email](car.rojas.sanchez@gmail.com)
+
+---
+*"El código es la herramienta, la solución es el objetivo."*
