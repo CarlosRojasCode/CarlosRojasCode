@@ -38,6 +38,9 @@ Soy un perfil híbrido que une la **potencia técnica** con la **visión de nego
 * **[📱 Engañón - Android App (TFG)](https://github.com/CarlosRojasCode/Enganon-Android-App)**
     *Aplicación nativa en Java de juego de roles con léxico andaluz. Incluye APK instalable en la sección de Releases.*
 
+* **[⚙️ Job Tracker](https://github.com/CarlosRojasCode/Job-Tracker)**
+    *API REST desarrollada con Spring Boot para gestionar el proceso de búsqueda de empleo: registrar candidaturas, hacer seguimiento de su estado (enviada, entrevista, descartada, oferta) y centralizar la información.*
+
 ---
 
 *"El código es la herramienta, la solución es el objetivo."*
