@@ -13,8 +13,8 @@ Soy un perfil híbrido que une la **potencia técnica** con la **visión de nego
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Odoo](https://img.shields.io/badge/Odoo-875A7B?style=for-the-badge&logo=odoo&logoColor=white)
 
-* **Backend:** Python (Odoo ERP), Java.
-* **Frontend & Data:** XML, SQL, Gestión de Bases de Datos.
+* **Backend:** Python (Odoo ERP), Java, Spring Boot, Spring Web, Spring Data.
+* **Frontend & Data:** HTML, CSS, Javascript.
 * **DevOps:** Docker, Entornos de despliegue profesional.
 * **Marketing & SEO:** Estrategia digital, UX/UI y optimización para buscadores.
 
@@ -22,7 +22,7 @@ Soy un perfil híbrido que une la **potencia técnica** con la **visión de nego
 
 ### 📈 ¿Qué aporto a un equipo?
 * **Mentalidad Resolutiva:** No solo escribo código, soluciono problemas de negocio.
-* **Perfil Híbrido:** Capacidad para hablar el lenguaje técnico y el comercial.
+* **Perfil Híbrido:** Capacidad para hablar el lenguaje técnico y el del negocio.
 * **Aprendizaje Continuo:** Inquieto por las nuevas tecnologías y la eficiencia en los procesos.
 
 ---
