@@ -29,7 +29,7 @@ Soy un perfil híbrido que une la **potencia técnica** con la **visión de nego
 
 ### 📫 Conectemos:
 - [LinkedIn](https://www.linkedin.com/in/carlosrojasanchez/)
-- [Email](car.rojas.sanchez@gmail.com)
+- [Email](mailto:car.rojas.sanchez@gmail.com)
 
 ---
 
