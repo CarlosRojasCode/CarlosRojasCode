@@ -1,46 +1,51 @@
-# ¡Hola! Soy Carlos Rojas 👋
+# Carlos Rojas Sánchez
 
-### 🚀 Desarrollador Full Stack (DAM) & Estratega de Marketing
+**Desarrollador backend en Sevilla** · Java, Spring Boot, Odoo y PostgreSQL
 
-Soy un perfil híbrido que une la **potencia técnica** con la **visión de negocio**. Mi objetivo es crear soluciones digitales que no solo funcionen perfectamente por dentro, sino que aporten resultados reales por fuera.
+Vengo del marketing y el diseño, y he llegado al código. Antes de escribir una línea intento entender qué necesitan el negocio y el usuario, y cuido que lo que construyo se pueda usar y explicar.
 
----
-
-### 🛠️ Mi Stack Técnico
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Odoo](https://img.shields.io/badge/Odoo-875A7B?style=for-the-badge&logo=odoo&logoColor=white)
-
-* **Backend:** Python (Odoo ERP), Java, Spring Boot, Spring Web, Spring Data.
-* **Frontend & Data:** HTML, CSS, Javascript.
-* **DevOps:** Docker, Entornos de despliegue profesional.
-* **Marketing & SEO:** Estrategia digital, UX/UI y optimización para buscadores.
+**Portfolio → [carlosrojascode.github.io](https://carlosrojascode.github.io/)**
 
 ---
 
-### 📈 ¿Qué aporto a un equipo?
-* **Mentalidad Resolutiva:** No solo escribo código, soluciono problemas de negocio.
-* **Perfil Híbrido:** Capacidad para hablar el lenguaje técnico y el del negocio.
-* **Aprendizaje Continuo:** Inquieto por las nuevas tecnologías y la eficiencia en los procesos.
+## Proyectos
+
+### [BEST XI](https://github.com/CarlosRojasCode/best-xi) · [demo ↗](https://best-xi-lake.vercel.app/)
+
+Predice la probabilidad de que un futbolista de LaLiga sea titular en un partido y explica el porqué en lenguaje sencillo. Un backend en Spring Boot importa datos reales de API-Football a PostgreSQL y calcula la probabilidad con un modelo ponderado.
+
+Validado con un *backtest* sobre la temporada 2023/24: **78 % de acierto en 2.120 predicciones**, usando solo los datos anteriores a cada partido.
+
+`Java 21` `Spring Boot 4` `Spring Data JPA` `PostgreSQL 16` `Flyway` `React 19` `Docker`
+
+### [Job Tracker API](https://github.com/CarlosRojasCode/Job-Tracker) · [API en producción ↗](https://job-tracker-44ay.onrender.com/api/candidaturas)
+
+API REST para llevar el seguimiento de una búsqueda de empleo sin depender de una hoja de cálculo. Arquitectura en capas (Controller → Service → Repository). El esquema lo controla Flyway con migraciones versionadas, así que los cambios en la base de datos son predecibles y trazables.
+
+`Java 21` `Spring Boot 4` `PostgreSQL 16` `Flyway` `OpenAPI` `Docker` `Render`
+
+### [Engañón](https://github.com/CarlosRojasCode/Enganon-Android-App) · [APK v1.0.0 ↗](https://github.com/CarlosRojasCode/Enganon-Android-App/releases/tag/v1.0.0)
+
+Juego de impostor para jugar en grupo con un solo móvil, ambientado en el léxico y el arte andaluz. App nativa que reparte los roles en secreto y lleva el estado de la partida. Proyecto final de DAM, con identidad visual también mía.
+
+`Java` `Android` `SQLite` `Material Design`
 
 ---
 
-### 📫 Conectemos:
-- [LinkedIn](https://www.linkedin.com/in/carlosrojasanchez/)
-- [Email](https://mail.google.com/mail/?view=cm&fs=1&to=car.rojas.sanchez@gmail.com)
+## Experiencia
 
----
+- **2025 — 2026 · Desarrollador de software en INCloud Solutions** (partner de Odoo). Módulos en Python con lógica de negocio, PostgreSQL, entornos Docker, migraciones de datos, reuniones con clientes y formación de usuarios.
+- **2023 · Técnico de marketing y diseño en XTRARED.** Diseño gráfico, SEO y webs en WordPress.
 
-### 🚀 Proyectos Destacados
+Formación: Técnico Superior en DAM (2026) y en Marketing y Publicidad (2023).
 
-* **[📱 Engañón - Android App (TFG)](https://github.com/CarlosRojasCode/Enganon-Android-App)**
-    *Aplicación nativa en Java de juego de roles con léxico andaluz. Incluye APK instalable en la sección de Releases.*
+## Stack
 
-* **[⚙️ Job Tracker](https://github.com/CarlosRojasCode/Job-Tracker)**
-    *API REST desarrollada con Spring Boot para gestionar el proceso de búsqueda de empleo: registrar candidaturas, hacer seguimiento de su estado (enviada, entrevista, descartada, oferta) y centralizar la información.*
+- **Backend:** Java · Spring Boot · Spring Data JPA · Python · Odoo
+- **Datos:** PostgreSQL · SQL · Flyway · SQLite
+- **Herramientas:** Docker · Git · Maven · OpenAPI / Swagger
+- **Además:** React · Android · Illustrator · Photoshop · InDesign
 
----
+## Contacto
 
-*"El código es la herramienta, la solución es el objetivo."*
+[LinkedIn](https://www.linkedin.com/in/carlosrojasanchez/) · [car.rojas.sanchez@gmail.com](mailto:car.rojas.sanchez@gmail.com) · [CV en PDF](https://carlosrojascode.github.io/assets/docs/CV_Carlos_Rojas_Sanchez.pdf)
